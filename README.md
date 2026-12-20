@@ -5,7 +5,7 @@
 ### <div align="center">I'm Galvarey, a full-stack developer 👨‍💻 working remotely from Asunción, Paraguay</div>
 
 <div align="center">
-<a href="https://galvarey.is-a.dev"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=Sr.+Software+Engineer+at+ITTI;CTO+at+Happy+Living;Co-founder+%26+CTO+of+Rebuscate;Game+Developer;Maker+%26+tinkerer" alt="Typing roles" /></a>
+<a href="https://galvarey.is-a.dev"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=Sr.+Software+Engineer;CTO+at+Happy+Living;Co-founder+%26+CTO+of+Rebuscate;Game+Developer;Maker+%26+tinkerer" alt="Typing roles" /></a>
 
 🌐 **Portfolio: [galvarey.is-a.dev](https://galvarey.is-a.dev)**
 </div>
@@ -15,7 +15,7 @@
 ### About Me
 
 - 😄 Specializing in React Native, POS devices and EMV payments, and video game development. I enjoy taking products from a blank repo all the way to production.
-- 🔭 Building POS applications at [ITTI](https://www.itti.digital), CTO of [Happy Living](https://happyliving.lat), co-founder and CTO of [Rebuscate](https://rebuscate.com), and making games with [Impossible Games](https://impossiblegames.fun).
+- 🔭 Builded POS applications at [ITTI](https://www.itti.digital), CTO of [Happy Living](https://happyliving.lat), co-founder and CTO of [Rebuscate](https://rebuscate.com), and making games with [Impossible Games](https://impossiblegames.fun).
 - 🤖 Orchestrating AI workflows and running our own embedding service for image and text search.
 - 🌐 Self-hosting the infrastructure behind all of them: Docker, Traefik, DNS, storage, backups and CI/CD.
 - 🌱 Learning machine learning, big data, payment processing and game design.
@@ -33,7 +33,7 @@
 
 ## Currently Working
 
-### Sr. Software Engineer at [ITTI](https://www.itti.digital) (2025 – present)
+### Sr. Software Engineer at [ITTI](https://www.itti.digital) (2025 – 2026)
 
 - Built payment terminal software for a new POS product, from early prototyping through production rollout.
 - Developed native device integrations and the EMV payment flow.
@@ -54,7 +54,7 @@
 - Built AI search on a self-hosted Qdrant database with our own embedding service, covering image, text and combined queries.
 - Collaborating with [Abel Franco](https://afranval.github.io).
 
-### Full-Stack Developer at [Impossible Games](https://impossiblegames.fun) (2023 – present)
+### Full-Stack Developer at [Impossible Games](https://impossiblegames.fun) (2023 – 2026)
 
 - Building Car'd, a card-based puzzle game with cars moving on grids.
 - Building the studio's tools and services.
